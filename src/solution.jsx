@@ -1,0 +1,4 @@
+import {Link,useParams} from 'react-router-dom';import {Page} from './ui';import {Solutions} from './home';import {solutions} from './data/solutions';import {services} from './data/services';import {NotFound} from './views';
+export const SolutionList=()=><Page title="Solutions" intro="Choose one, or combine them into one system."><Solutions/></Page>;
+export function SolutionPage(){const{slug}=useParams();const s=solutions.find(x=>x.slug===slug);if(!s)return <NotFound/>;
+return <Page title={s.title} intro={s.text}><h2>What we deliver</h2><div className="grid3">{s.delivers.map(([n,u])=><Link className="box" key={u} to={`/services/${u}`}><b className="block">{n}</b>{services.find(x=>x.slug===u)?.solution}</Link>)}</div><Link className="btn mt-6" to="/start-project">Discuss {s.title.toLowerCase()}</Link></Page>}

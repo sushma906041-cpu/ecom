@@ -1,0 +1,1 @@
+{"name":"ecommerce-studio","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"react":"^18","react-dom":"^18","react-router-dom":"^6"},"devDependencies":{"@tailwindcss/vite":"^4","@vitejs/plugin-react":"^4","tailwindcss":"^4","vite":"^6"}}
