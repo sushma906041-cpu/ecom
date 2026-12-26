@@ -9,3 +9,6 @@ export const pages = {
     'privacy-policy': { title: 'Privacy policy', intro: 'This policy is awaiting business and legal details and must be completed before launch.', items: [] },
     terms: { title: 'Terms and conditions', intro: 'These terms are awaiting business and legal details and must be completed before launch.', items: [] }
 };
+pages['resources/blog']={title:'Blog',intro:'No articles are published yet.',items:[]};
+pages['resources/learn']={title:'Learn',intro:'E-commerce basics before you build.',items:[['Choosing a platform','Shopify is hosted, WooCommerce runs on WordPress, custom suits unusual workflows.'],['Running costs','Budget for hosting, payment fees, tools and maintenance.'],['Catalogue readiness','Collect product names, prices, photos and stock counts.']]};
+pages['resources/how-to-build']={title:'How to build your store',intro:'Five steps from idea to launch.',items:[['1. Define','What you sell and who buys it.'],['2. Explore','Try storefront demos and pick a direction.'],['3. Prepare','Products, images, policies and payment account.'],['4. Build and test','Check checkout on a phone.'],['5. Launch','Publish, monitor and improve.']]};
