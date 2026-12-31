@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Verdant Tea</title>
+<meta name="claude:search" content="Verdant Tea is a demo organic tea shop. Browse green tea, herbal blends, collections and offers, open product details, add to cart and try the code TEA15. Forest green, cream and gold styling with illustrated tea packets.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=Jost:wght@300;400;500&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fdefe1;--card:#f6e3d0;--ink:#6e4735;--forest:#885c47;--on:#fdefe1;--earth:#885c47;--gold:#c9a78e;--sage:#b4c4a6;--mustard:#e3c684;--blue:#aac8c2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.6 Jost,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:300;line-height:1.12;margin:0 0 .5em}h1{font-size:clamp(2.6rem,6vw,4.8rem)}h2{font-size:clamp(1.8rem,3.5vw,2.7rem)}h3{font-size:1.25rem;margin:.6em 0 .1em}
+a{color:inherit;text-decoration:none}.w{max-width:1150px;margin:auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;border-bottom:1px solid var(--gold)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding-block:14px}.logo{font:500 1.5rem Fraunces,Georgia,serif;margin-right:auto}nav a[aria-current]{border-bottom:2px solid var(--gold)}
+button,.btn{font:400 .95rem Jost,sans-serif;background:var(--forest);color:var(--on);border:1px solid var(--gold);padding:10px 20px;border-radius:2px;cursor:pointer;display:inline-block}.alt{background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+section{padding-block:56px}.grid{display:grid;gap:30px 22px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.shot{background:var(--sage);padding:22px 20px 0;display:block}.grid>article{border:1px solid var(--gold);padding:8px}.grid>article:nth-child(3n+2) .shot{background:var(--blue)}.grid>article:nth-child(3n) .shot{background:var(--mustard)}h2{text-transform:uppercase;color:var(--earth)}.shot svg{display:block;width:100%;max-width:190px;margin:auto}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.two{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center}
+.hero{background:var(--sage)}.hero .alt{color:var(--ink)}.packs{display:flex;align-items:flex-end;justify-content:center}.packs svg{width:36%}.packs svg:nth-child(2){width:44%;margin:0 -4%;position:relative}
+.band{background:var(--card)}#m>section:nth-of-type(4){background:var(--blue)}#m>section:nth-of-type(6){background:var(--mustard)}.line{border-top:1px solid var(--gold);padding-top:12px}
+input{font:inherit;padding:9px 12px;border:1px solid var(--gold);background:var(--bg);color:var(--ink);max-width:100%}
+dt{color:var(--earth);font-weight:500}dd{margin:0 0 10px}
+aside{position:fixed;top:0;bottom:0;right:0;width:min(380px,100%);background:var(--bg);border-left:1px solid var(--gold);z-index:20;padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));overflow:auto}
+footer{background:var(--forest);color:var(--on);padding-block:30px}
+</style></head><body>
+<header><nav class="w" aria-label="Main"><a class="logo" href="#home">Verdant Tea</a><a href="#home">Home</a><a href="#green">Green Tea</a><a href="#herbal">Herbal Blends</a><a href="#collections">Tea Collections</a><a href="#offers">Special Offers</a><button class="alt" id="cb">Cart (0)</button></nav></header>
+<main id="m"></main><aside id="c" hidden aria-label="Cart"></aside>
+<footer><div class="w">Verdant Tea demo store. Products, prices, origins and reviews are samples. No payment is taken and no orders are shipped.</div></footer>
+<script>
+const P=[
+['sencha','Spring Sencha','Green',540,'Uji, Japan','Organic green tea leaves','Fresh grass, sweet pea, gentle sea breeze','2 g in 180 ml at 75 °C for 1 minute','100 g pouch','#56703f'],
+['matcha','Stone-Ground Matcha','Matcha',1250,'Nishio, Japan','Organic shade-grown green tea','Creamy, deep umami, soft cocoa finish','Sift 2 g, whisk with 70 ml at 75 °C','30 g tin','#718a32'],
+['assam','Estate Assam','Black',480,'Upper Assam, India','Organic black tea leaves','Malt, honey, dried fig','2.5 g in 200 ml at 95 °C for 4 minutes','100 g pouch','#6b3f27'],
+['white','Silver Needle','White',890,'Fujian, China','Organic white tea buds','Melon, hay, light honey','3 g in 180 ml at 80 °C for 4 minutes','50 g pouch','#8d8a72'],
+['chamomile','Golden Chamomile','Chamomile',420,'Nile Valley, Egypt','Organic whole chamomile flowers','Apple, honey, warm meadow','2 g in 200 ml at 95 °C for 5 minutes, covered','50 g pouch','#b08a2e'],
+['tulsi','Tulsi Mint Infusion','Herbal',450,'Uttarakhand, India','Organic tulsi, peppermint, lemongrass','Cool mint, clove, bright citrus','2 g in 200 ml at 95 °C for 5 minutes','75 g pouch','#2f6251'],
+['gift','The Ritual Gift Box','Gift boxes',1850,'Japan, India, Egypt','Sencha, Assam, chamomile','Three moods: fresh, malty, floral','Follow the card for each tea','3 × 30 g box','#5a3d2b'],
+['estate','Origins Collection','Premium collections',2400,'Japan, China, India','Sencha, Silver Needle, Assam, tulsi blend','A tasting journey from delicate to bold','Follow the card for each tea','4 × 30 g box','#1f3a2a']];
+const R=n=>'₹'+n.toLocaleString('en-IN');
+function pack(p,label=true){const n=p[1],t=p[2],c=p[9],box=t=='Gift boxes'||t=='Premium collections',tin=t=='Matcha';
+let s=`<ellipse cx="100" cy="237" rx="96" ry="11" fill="#f6e3d0"/><path d="M100 66Q94 38 104 8" stroke="#5f7d45" stroke-width="2" fill="none"/><path d="M99 40q-30-2-34-22q27-2 34 22M101 28q4-25 30-23q-4 23-30 23" fill="#7d9c55"/>`+(box?`<path d="M24 84h152v150H24z" fill="#fbf4ea" stroke="#c9a78e"/><path d="M18 64h164v26H18z" fill="#f6e3d0" stroke="#c9a78e"/>`:`<path d="M40 58h120l6 176q-66 8-132 0z" fill="#fbf4ea" stroke="#c9a78e"/><path d="M40 74h120" stroke="#c9a78e"/>`)+`<path d="M140 236q24-32 56 0z" fill="${c}"/>`;
+return `<svg viewBox="0 0 200 250" role="img" aria-label="${n} packaging">${s}<path d="M66 138h68v42a34 34 0 0 1-68 0z" fill="${c}"/><g text-anchor="middle" font-family="Georgia,serif"><text x="100" y="112" font-size="20" fill="#885c47">Verdant</text>${label?`<text x="100" y="127" font-size="9" fill="#885c47">${t=='Premium collections'?'Origins':t}</text>`:''}<text x="100" y="176" font-size="13" fill="#fdefe1">tea</text></g></svg>`}
+const card=p=>`<article><a class="shot" href="#tea-${p[0]}">${pack(p)}</a><h3><a href="#tea-${p[0]}">${p[1]}</a></h3><div class="row"><span>${R(p[3])}, ${p[8]}</span><button data-add="${p[0]}">Add to Cart</button></div></article>`;
+const grid=a=>`<div class="grid">${a.map(card).join('')}</div>`,pick=(...i)=>i.map(x=>P[x]),sec=(h,b,c='')=>`<section class="${c}"><div class="w"><h2>${h}</h2>${b}</div></section>`;
+const news=()=>sec('Letters from the tea table','<p>Brewing notes and new harvests. This demo does not store or send your email.</p><form data-news><input type="email" required aria-label="Email" placeholder="you@example.com"> <button>Subscribe</button><p role="status"></p></form>','band');
+const home=()=>`<section class="hero"><div class="w two"><div><h1>A Better Ritual Begins With Tea.</h1><p>Organic leaves, flowers and herbs for slower mornings and quieter evenings.</p><a class="btn" href="#green">Shop Organic Tea</a> <a class="btn alt" href="#collections">Explore Collections</a></div><div class="packs">${pack(P[0])+pack(P[1])+pack(P[4])}</div></div></section>`
++sec('Featured collections',grid(pick(6,7)))+sec('Bestselling teas',grid(pick(0,1,2,4)))
++sec('From garden to cup',`<div class="two"><p>Good tea starts with healthy soil and patient picking. Our sourcing standard asks for certified organic gardens, named origins and small harvest lots.</p><p class="line">This is a demo brand. Add your supplier names and certificates here before selling anything as organic.</p></div>`,'band')
++sec('How to prepare your cup',`<ol class="grid"><li class="line"><h3>Warm the cup</h3>Rinse your pot and cup with hot water.</li><li class="line"><h3>Measure and pour</h3>Use about 2 g of leaf. Keep green tea near 75 °C and herbs near 95 °C.</li><li class="line"><h3>Steep and savour</h3>One minute for sencha, five for chamomile. Taste, then adjust.</li></ol>`)
++sec('What drinkers say',`<p>Sample testimonials for layout. Replace with real customer words.</p><div class="grid">${['“My evening chamomile is now the calmest ten minutes of the day.”','“The sencha tastes fresh and the brewing guide made it easy.”','“A thoughtful gift box that felt special to open.”'].map(q=>`<blockquote class="line" style="margin:0">${q}<br><small>Sample review</small></blockquote>`).join('')}</div>`)+news();
+const offers=()=>sec('Special offers',`<p>Take 15% off your first order with code <b>TEA15</b> (demo).</p><button data-claim>Claim 15% discount</button><p role="status" id="cs"></p>`)+sec('Discovery bundles and gift boxes',grid(pick(6,7)),'band')+sec('Subscribe and save (demo)','<p>Picture a monthly tea delivery at 10% less. Subscription billing is not set up, so nothing can be subscribed to or charged.</p>');
+const detail=p=>`<section><div class="w two"><div class="shot">${pack(p)}<div class="row" style="justify-content:center;margin-top:12px">${['Front','Leaf mark'].map((x,i)=>`<button class="alt" data-view="${i}" data-id="${p[0]}">${x}</button>`).join('')}</div></div><div><h1 style="font-size:2.6rem">${p[1]}</h1><p>${R(p[3])}</p><dl>${[['Tea origin (sample)',4],['Ingredients',5],['Flavour profile',6],['Brewing instructions',7],['Packaging size',8]].map(x=>`<dt>${x[0]}</dt><dd>${p[x[1]]}</dd>`).join('')}</dl><button data-add="${p[0]}">Add to Cart</button><h3>Customer reviews</h3><p class="line">Sample review: “Lovely aroma and easy to brew.” Real reviews will appear once customers leave them.</p></div></div></section>`+sec('You may also like',grid(P.filter(x=>x!=p).slice(0,3)));
+function route(){const h=location.hash.slice(1)||'home';let p=P.find(x=>'tea-'+x[0]==h);
+m.innerHTML=p?detail(p):h=='green'?sec('Green tea and matcha',grid(pick(0,1))):h=='herbal'?sec('Herbal blends',grid(pick(4,5))):h=='collections'?sec('Tea collections',`<p>${['All',...P.map(x=>x[2])].map(t=>`<button class="alt" data-f="${t}">${t}</button>`).join(' ')}</p><div id="f">${grid(P)}</div>`):h=='offers'?offers():home();
+document.querySelectorAll('nav a[href]').forEach(a=>a.getAttribute('href')=='#'+h&&!a.className?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)}
+let cart={},code=false;
+function draw(){const k=Object.keys(cart),sub=k.reduce((s,i)=>s+P.find(p=>p[0]==i)[3]*cart[i],0),off=code?Math.round(sub*.15):0;
+cb.textContent=`Cart (${k.reduce((s,i)=>s+cart[i],0)})`;
+c.innerHTML=`<div class="row"><h2>Your cart</h2><button class="alt" data-close>Close</button></div>${k.map(i=>{const p=P.find(p=>p[0]==i);return `<div class="row line"><span>${p[1]}<br>${R(p[3]*cart[i])}</span><span><button class="alt" data-q="-1" data-id="${i}" aria-label="Remove one">−</button> ${cart[i]} <button class="alt" data-q="1" data-id="${i}" aria-label="Add one">+</button></span></div>`}).join('')||'<p>Your cart is empty. Choose a tea to begin.</p>'}<p><input id="ci" aria-label="Discount code" placeholder="Discount code" value="${code?'TEA15':''}"> <button data-apply>Apply</button></p><p role="status" id="ms">${code?'TEA15 applied (demo).':''}</p><p>Subtotal ${R(sub)}<br>Discount ${R(off)}<br><b>Total ${R(sub-off)}</b></p><button data-pay>Checkout</button><p role="status" id="ps"></p>`}
+addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(b==cb){c.hidden=!c.hidden}
+if(d.add){cart[d.add]=(cart[d.add]||0)+1;draw();c.hidden=false}
+if(d.q){cart[d.id]+=+d.q;if(!cart[d.id])delete cart[d.id];draw()}
+if('close'in d)c.hidden=true;
+if('apply'in d){code=ci.value.trim().toUpperCase()=='TEA15';draw();if(!code)ms.textContent='That code is not valid. Try TEA15.'}
+if('claim'in d){code=true;draw();cs.textContent='TEA15 is now applied to your cart.'}
+if('pay'in d)ps.textContent='This is a demo. Checkout and payments are not connected.';
+if(d.f)f.innerHTML=grid(P.filter(p=>d.f=='All'||p[2]==d.f));
+if(d.view){const p=P.find(p=>p[0]==d.id),s=b.closest('.shot').querySelector('svg');s.outerHTML=pack(p);if(d.view=='1')b.closest('.shot').querySelector('svg').setAttribute('viewBox','50 100 100 90')}});
+addEventListener('submit',e=>{e.preventDefault();e.target.querySelector('[role=status]').textContent='Thank you. This was a demo sign-up, so nothing was saved.'});
+addEventListener('hashchange',route);draw();route();
+</script></body></html>

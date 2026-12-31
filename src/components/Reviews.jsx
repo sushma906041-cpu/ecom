@@ -1,0 +1,4 @@
+import reviews from '../data/reviews.json';
+// Add real reviews to data/reviews.json: {"name","text","date","rating","url","project"}
+export function Reviews(){const list=reviews.length?reviews:[1,2,3].map(n=>({name:`Review placeholder ${n}`,text:'A real Facebook review will appear here.'}));
+return <section className="max-w-6xl mx-auto px-5 py-16"><h2 className="!mt-0">What businesses say about EcomDive</h2><div className="grid3">{list.map(r=><figure key={r.name} className={`box ${r.url?'':'border-dashed'}`}><blockquote>{r.text}</blockquote><figcaption className="mt-3 font-bold">{r.name}{r.rating&&` · ${r.rating}/5`}</figcaption><p className="text-sm">{[r.project,r.date].filter(Boolean).join(' · ')}</p>{r.url&&<a className="underline" href={r.url} target="_blank" rel="noreferrer">Read on Facebook</a>}</figure>)}</div></section>}

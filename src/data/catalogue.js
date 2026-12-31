@@ -1,3 +1,4 @@
+import list from './storefronts.json';
 export const categories = ['Fashion', 'Beauty and Cosmetics', 'Electronics', 'Lifestyle', 'Home and Living', 'General Retail', 'Food and Beverage'];
 const t = (order, name, category, demo, description) => ({ id: `sf-${order}`, name, slug: name.toLowerCase(), category, description, demo, order, gallery: [], features: [], functionality: [], customization: ['Brand colours and logo', 'Content and product categories'], startingPrice: 'Confirmed on enquiry', published: true, featured: order < 4, added: '2026-12-25' });
 export const storefronts = [
@@ -15,3 +16,7 @@ export const packages = [
     ['Managed Commerce Growth', '$1,000–$3,000', 'Custom platform, accounts, dashboard, automation, agreed ongoing support.'],
     ['Advanced Commerce', '$3,000–$10,000+', 'Complex workflows, large catalogues, cloud architecture, custom software.']
 ];
+
+// EcomDive storefronts are managed in storefronts.json.
+for (const s of storefronts) s.featured = false;
+storefronts.push(...list.map(s => ({ ...s, id: s.slug, demo: s.domain || s.design, image: `/assets/storefronts/${s.slug}/desktop.webp`, gallery: [], features: [], functionality: [], customization: ['Brand colours and logo', 'Layout and content', 'Product categories'], startingPrice: 'Confirmed on enquiry', published: true, added: '2026-12-30' })));

@@ -1,0 +1,1 @@
+export const PlanTable=({plans,rows})=><div className="overflow-x-auto"><table className="box w-full min-w-[720px] text-left text-sm [&_td]:p-2 [&_th]:p-2"><thead><tr><th>Feature</th>{plans.map(p=><th key={p[0]}>{p[0]}<br/>{p[1]}</th>)}</tr></thead><tbody>{rows.map(r=><tr className="border-t" key={r[0]}>{r.map((c,i)=><td key={i}>{c}</td>)}</tr>)}</tbody></table></div>;

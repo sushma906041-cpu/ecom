@@ -1,0 +1,7 @@
+import {Link} from 'react-router-dom';
+export const anchor=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+export const headings=t=>t.split('\n').filter(l=>l.startsWith('## ')).map(l=>l.slice(3));
+const inline=t=>t.split(/(\*\*.*?\*\*|\*[^*]+\*|\[.*?\]\(.*?\))/).map((p,i)=>{const l=p.match(/^\[(.*)\]\((.*)\)$/);if(l)return l[2].startsWith('http')?<a key={i} className="underline text-sea" href={l[2]} target="_blank" rel="noreferrer">{l[1]}</a>:<Link key={i} className="underline text-sea" to={l[2]}>{l[1]}</Link>;return p.startsWith('**')?<b key={i}>{p.slice(2,-2)}</b>:p.startsWith('*')?<em key={i}>{p.slice(1,-1)}</em>:p});
+const line=(l,i)=>l.startsWith('### ')?<h3 key={i} className="font-bold text-lg mt-5">{l.slice(4)}</h3>:l.startsWith('## ')?<h2 key={i} id={anchor(l.slice(3))} className="scroll-mt-28">{l.slice(3)}</h2>:l.startsWith('- ')?<li key={i} className="ml-6 list-disc">{inline(l.slice(2))}</li>:<p key={i} className="my-3 leading-7">{inline(l)}</p>;
+const Table=({rows})=><div className="overflow-x-auto"><table className="box w-full min-w-[640px] text-sm text-left [&_td]:p-2 [&_th]:p-2"><tbody>{rows.map((r,i)=><tr key={i} className="border-b">{r.split('|').slice(1,-1).map((c,j)=>i?<td key={j}>{c}</td>:<th key={j}>{c}</th>)}</tr>)}</tbody></table></div>;
+export const Markdown=({text})=>{const out=[];let rows=[];text.trim().split('\n').forEach((l,i)=>{if(l.startsWith('|'))return rows.push(l);if(rows.length){out.push(<Table key={'t'+i} rows={rows}/>);rows=[]}if(l)out.push(line(l,i))});return out};

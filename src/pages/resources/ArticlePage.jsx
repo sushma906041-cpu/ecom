@@ -1,0 +1,13 @@
+import {useEffect} from 'react';import {Link,useParams} from 'react-router-dom';import {Page} from '../../components/Page';import {articles,published,sections} from '../../data/resources';import {NotFound} from '../info/NotFound';import {Markdown,headings,anchor} from '../../components/resources/Markdown';
+const bodies=import.meta.glob('../../content/resources/*.md',{query:'?raw',import:'default',eager:true});
+export function ArticlePage(){const{section,slug}=useParams();const a=articles.find(x=>x[0]===section&&x[1]===slug),m=published[`${section}/${slug}`],body=bodies[`../../content/resources/${section}--${slug}.md`];
+useEffect(()=>{if(!a)return;const tags=[];const add=(tag,attrs,text)=>{const e=document.createElement(tag);Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));if(text)e.textContent=text;document.head.append(e);tags.push(e)};
+if(!m)add('meta',{name:'robots',content:'noindex'});else{document.title=m.seo;document.querySelector('meta[name=description]')?.setAttribute('content',m.meta);
+add('script',{type:'application/ld+json'},JSON.stringify([{'@context':'https://schema.org','@type':'Article',headline:a[2],description:m.meta,publisher:{'@type':'Organization',name:'EcomDive'}},{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Resources','/resources'],[a[2],`/resources/${section}/${slug}`]].map(([name,u],i)=>({'@type':'ListItem',position:i+1,name,item:`https://ecomdive.com${u}`}))}]))}
+return()=>tags.forEach(e=>e.remove())},[a,m]);
+if(!a)return <NotFound/>;const label=sections.find(s=>s[0]===section)[1];
+if(!m||!body)return <Page title={a[2]} intro="This guide is being written."><Link className="btn mt-4" to="/resources">Back to resources</Link></Page>;
+const related=articles.filter(x=>published[`${x[0]}/${x[1]}`]&&x!==a);
+return <main className="max-w-3xl mx-auto px-5 py-12"><nav aria-label="Breadcrumb" className="text-sm mb-4"><Link to="/resources">Resources</Link> / <Link to={`/resources/${section}`}>{label}</Link></nav><h1 className="!text-3xl md:!text-5xl">{a[2]}</h1>{m.image&&<img src={m.image} alt={m.alt} width="800" height="450" className="my-6 w-full aspect-video object-cover object-top rounded-xl"/>}
+<nav aria-label="Contents" className="box my-6"><b>Contents</b>{headings(body).map(h=><a key={h} className="block underline" href={`#${anchor(h)}`}>{h}</a>)}</nav><article><Markdown text={body}/></article>
+<div className="box !bg-ink text-white mt-10"><b>Planning an online store?</b><br/><Link className="btn mt-3" to="/start-project">Discuss your project</Link></div><h2>Related articles</h2>{related.map(x=><Link key={x[0]+x[1]} className="box mb-2" to={`/resources/${x[0]}/${x[1]}`}>{x[2]}</Link>)}</main>}

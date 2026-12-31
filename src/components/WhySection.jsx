@@ -1,0 +1,3 @@
+import { why } from '../data/why';
+
+export const Why=({title})=><section className="bg-gradient-to-b from-white to-tape/10 px-5 py-16"><div className="max-w-6xl mx-auto"><h2 className="text-center !mt-0">{title}</h2><div className="grid gap-6 md:grid-cols-3 mt-8">{why.map(([a,b,c],i)=><div key={a} className="border border-ink/15 px-8 py-14 flex flex-col"><span className="text-sm mb-3">0{i+1}</span><h3 className="text-xl font-bold"><span className="bg-sea/10 px-1 box-decoration-clone">{a}</span></h3><p className="mt-3 grow">{b}</p><b className="mt-5 text-sm text-sea">{c}</b></div>)}</div></div></section>;

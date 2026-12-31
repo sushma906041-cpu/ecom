@@ -1,0 +1,41 @@
+[
+ {
+  "slug": "lumiere",
+  "name": "Lumière",
+  "domain": "https://lumiere.ecomdive.com/",
+  "category": "Beauty and Cosmetics",
+  "description": "A beauty storefront design.",
+  "featured": true,
+  "order": -3,
+  "design": "/demos/lumiere/index.html"
+ },
+ {
+  "slug": "atelier",
+  "name": "Atelier",
+  "domain": "https://atelier.ecomdive.com/",
+  "category": "Home and Living",
+  "description": "A furniture and living storefront design.",
+  "featured": true,
+  "order": -2
+ },
+ {
+  "slug": "inova",
+  "name": "Inova",
+  "domain": "https://inova.store.ecomdive.com/",
+  "category": "Electronics",
+  "description": "A demo electronics storefront with phone comparison, cart and discount code.",
+  "featured": true,
+  "order": -1,
+  "design": "/demos/inova/index.html"
+ },
+ {
+  "slug": "verdant-tea",
+  "name": "Verdant Tea",
+  "domain": "",
+  "category": "Food and Beverage",
+  "description": "A demo organic tea shop with blends, offers and a cart.",
+  "featured": true,
+  "order": 0,
+  "design": "/demos/verdant-tea/index.html"
+ }
+]

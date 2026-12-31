@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EcomDive symbol">
+  <rect width="64" height="64" rx="14" fill="#061A3A"/>
+  <path d="M12 35 27 20h21L37 31H27L12 46Z" fill="#FFFFFF"/>
+  <path d="M12 46h20l20-20v12L37 53H19c-5 0-8-3-7-7Z" fill="#0866F5"/>
+  <path d="m37 27 15-5v15Z" fill="#0866F5"/>
+</svg>

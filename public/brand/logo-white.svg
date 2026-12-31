@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-labelledby="title desc">
+  <title id="title">EcomDive</title>
+  <desc id="desc">EcomDive e-commerce studio logo for dark backgrounds</desc>
+  
+  <g transform="translate(8 8) scale(0.75)">
+    <rect width="64" height="64" rx="14" fill="#061A3A"/>
+    <path d="M12 35 27 20h21L37 31H27L12 46Z" fill="#FFFFFF"/>
+    <path d="M12 46h20l20-20v12L37 53H19c-5 0-8-3-7-7Z" fill="#0866F5"/>
+    <path d="m37 27 15-5v15Z" fill="#0866F5"/>
+  </g>
+
+  <text x="76" y="43" font-family="Inter, Arial, Helvetica, sans-serif" font-size="34" font-weight="750" letter-spacing="-1.4">
+    <tspan fill="#FFFFFF">Ecom</tspan><tspan fill="#4D91FF">Dive</tspan>
+  </text>
+  <text x="78" y="62" font-family="Inter, Arial, Helvetica, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.1" fill="#CBD5E1">E-COMMERCE STUDIO</text>
+</svg>

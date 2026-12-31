@@ -1,0 +1,222 @@
+{
+ "website": [
+  [
+   "Basic",
+   "$0",
+   "₹0",
+   "Template preview|Responsive demonstration|Customisation discussion|No live production website"
+  ],
+  [
+   "Starter",
+   "$100–$300",
+   "₹6,000–₹15,000",
+   "Template-based responsive website|Basic branding|Product portfolio and essential pages|Page titles, descriptions and contact form"
+  ],
+  [
+   "Essential",
+   "$300–$1,000",
+   "₹15,000–₹49,000",
+   "Customised storefront, cart and checkout|Product and order dashboard|On-page SEO and sitemap|3 months bug fixes and agreed customisation"
+  ],
+  [
+   "Professional",
+   "$1,000–$3,000",
+   "₹49,000+",
+   "Custom design and integrations|Inventory, orders and customers|Technical SEO and Search Console setup|6 months agreed support, customisation and bug fixes at no extra charge"
+  ],
+  [
+   "Enterprise",
+   "Let’s discuss",
+   "Let’s discuss",
+   "Custom architecture and large catalogues|Complex workflows|Market expert involvement|SEO and support plan agreed together"
+  ]
+ ],
+ "platform": [
+  [
+   "Free",
+   "$0",
+   "₹0",
+   "1 user|50 customer records|10 products|Basic dashboard"
+  ],
+  [
+   "Starter",
+   "$19/month",
+   "₹999/month",
+   "12 users|5,000 customer records|100 products|Inventory and orders"
+  ],
+  [
+   "Professional",
+   "$29/month",
+   "₹1,499/month",
+   "5 users|Unlimited customer records|500 products|Business analytics"
+  ],
+  [
+   "Business",
+   "$49/month",
+   "INR on request",
+   "1,000 products|Natural-language search (planned)|Smart discovery (planned)|Advanced business tools|Content and website posting crafted by experienced market experts"
+  ],
+  [
+   "Premium",
+   "$99/month",
+   "INR on request",
+   "Advanced smart search (planned)|Advanced workflows|Expanded analytics|Priority support, subject to terms"
+  ]
+ ],
+ "compare": [
+  [
+   "Users",
+   "1",
+   "12",
+   "5",
+   "To confirm",
+   "To confirm"
+  ],
+  [
+   "Customer records",
+   "50",
+   "5,000",
+   "Unlimited",
+   "To confirm",
+   "To confirm"
+  ],
+  [
+   "Products",
+   "10",
+   "100",
+   "500",
+   "1,000",
+   "To confirm"
+  ],
+  [
+   "Product management",
+   "Basic",
+   "Yes",
+   "Advanced",
+   "Advanced",
+   "Advanced"
+  ],
+  [
+   "Inventory",
+   "—",
+   "Yes",
+   "Yes",
+   "Advanced",
+   "Advanced"
+  ],
+  [
+   "Orders",
+   "—",
+   "Yes",
+   "Yes",
+   "To confirm",
+   "Advanced"
+  ],
+  [
+   "Natural-language search",
+   "—",
+   "—",
+   "—",
+   "Planned",
+   "To confirm"
+  ],
+  [
+   "Smart search",
+   "—",
+   "—",
+   "—",
+   "Planned",
+   "Planned"
+  ],
+  [
+   "Analytics",
+   "—",
+   "—",
+   "Yes",
+   "To confirm",
+   "Expanded"
+  ],
+  [
+   "API integrations",
+   "—",
+   "—",
+   "—",
+   "To confirm",
+   "Where available"
+  ],
+  [
+   "Expert content and posting",
+   "—",
+   "—",
+   "—",
+   "Yes",
+   "To confirm"
+  ],
+  [
+   "Support",
+   "To confirm",
+   "To confirm",
+   "To confirm",
+   "To confirm",
+   "Priority"
+  ]
+ ],
+ "websiteCompare": [
+  [
+   "Website type",
+   "Preview only",
+   "Portfolio / company",
+   "Online store",
+   "Custom store",
+   "Enterprise platform"
+  ],
+  [
+   "Design",
+   "Template",
+   "Template + branding",
+   "Customised",
+   "Custom",
+   "Custom"
+  ],
+  [
+   "Cart and checkout",
+   "—",
+   "—",
+   "Yes",
+   "Yes",
+   "Yes"
+  ],
+  [
+   "Product and order dashboard",
+   "—",
+   "—",
+   "Yes",
+   "Advanced",
+   "Custom"
+  ],
+  [
+   "SEO",
+   "—",
+   "Basic tags",
+   "On-page + sitemap",
+   "Technical SEO",
+   "Agreed strategy"
+  ],
+  [
+   "Bug fixes",
+   "—",
+   "To confirm",
+   "3 months",
+   "6 months",
+   "Agreed"
+  ],
+  [
+   "Customisation support",
+   "Discussion",
+   "Basic",
+   "Agreed, 3 months",
+   "Agreed, 6 months",
+   "Agreed"
+  ]
+ ]
+}

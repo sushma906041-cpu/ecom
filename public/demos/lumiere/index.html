@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumière Beauty</title>
+<meta name="claude:search" content="A demo luxury skincare and makeup online store called Lumière Beauty. Visitors browse products, view details, fill a bag and try a promo code, in English, French or Russian with US dollar or ruble prices. Ivory, champagne and muted rose editorial design.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--sand:#f3f2ee;--champ:#dedbd4;--ink:#171614;--rose:#8a6a55;--card:#ffffff;--serif:'Cormorant Garamond',Georgia,serif;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171311;--sand:#2a231e;--champ:#806a4b;--ink:#f6efe4;--card:#211c18;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#171311;--sand:#2a231e;--champ:#806a4b;--ink:#f6efe4;--card:#211c18;color-scheme:dark}
+*{box-sizing:border-box;margin:0}html{scroll-padding-top:env(safe-area-inset-top,0)}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:var(--serif);font-weight:500;line-height:1.05}
+h1{font-size:clamp(46px,7.5vw,100px)}h2{font-size:clamp(32px,4vw,52px);margin-bottom:24px}h3{font-size:23px}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:1px solid var(--ink);padding:11px 22px}
+.solid{background:var(--ink);color:var(--bg)}
+.bar{background:var(--ink);color:var(--bg);text-align:center;padding:7px 16px;font-size:13px}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--bg);border-bottom:1px solid var(--sand);display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;padding:14px 5vw}
+.logo{font-size:30px}nav{display:flex;gap:22px;flex:1;overflow-x:auto}nav a{padding:4px 0;border-bottom:1px solid transparent}nav a.on{border-color:var(--rose)}
+.tools{display:flex;gap:8px}.tools select,.tools button{padding:6px 10px;background:var(--bg);border:1px solid var(--champ)}
+section{padding:64px 5vw}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:4vw;align-items:center;background:var(--sand)}
+.hero p{max-width:46ch;margin:20px 0 28px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.arch{background:linear-gradient(var(--champ),var(--card));border-radius:300px 300px 0 0;display:flex;justify-content:center;align-items:flex-end;padding:60px 20px 30px;min-height:430px}
+.arch svg{width:36%;margin:0 -2%;filter:drop-shadow(12px 14px 10px #0003)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:32px 20px}
+.pic{display:flex;justify-content:center;align-items:flex-end;background:radial-gradient(circle at 50% 30%,var(--card),var(--sand));aspect-ratio:4/5;padding:24px;margin-bottom:12px}
+.pic svg{height:85%;filter:drop-shadow(10px 10px 8px #0002)}
+del{opacity:.55;margin-right:8px}.sale{color:var(--rose);font-weight:600}
+.card button{margin-top:8px;width:100%}
+.band{background:#171311;color:#f8f4ec;text-align:center}.band button{border-color:#f8f4ec;color:#f8f4ec;margin-top:20px}
+.rose{background:#171614;color:#fff;text-align:center}.rose button{border-color:#fff;color:#fff}
+.timer{font:500 44px var(--serif);margin:12px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.col{display:block;padding:48px 24px;background:var(--sand);border-radius:160px 160px 0 0;text-align:center}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}.chips button{border-color:var(--champ)}
+input{background:var(--card);border:1px solid var(--champ);padding:11px;min-width:0;flex:1}
+dt{font-weight:600;margin-top:16px}
+aside{position:fixed;top:0;bottom:0;right:0;width:min(400px,100%);background:var(--card);z-index:20;padding:calc(24px + env(safe-area-inset-top,0px)) 24px 24px;overflow:auto;box-shadow:-20px 0 50px #0004}
+.line{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--sand)}.line button{padding:0 9px}
+footer{padding:32px 5vw;border-top:1px solid var(--sand);font-size:13px}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}nav{order:3;flex-basis:100%;gap:16px}.tools{margin-left:auto}section{padding:42px 5vw}}
+button{border-radius:40px;transition:transform .2s}button:hover{transform:translateY(-2px)}
+input,textarea,.tools select{border-radius:30px}textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--champ);padding:14px;border-radius:20px}
+.hero{margin:14px;border-radius:32px;min-height:600px;grid-template-columns:1fr 1.1fr}
+.stage{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:460px;padding-bottom:40px}
+.stage:before{content:"";position:absolute;width:min(380px,80%);aspect-ratio:1;border-radius:50%;background:var(--card);top:20px}
+.stage:after{content:"";position:absolute;bottom:18px;width:75%;height:44px;border-radius:50%;background:#0003;filter:blur(18px)}
+.stage svg{position:relative;z-index:1;width:30%;margin:0 -3%}.stage svg:nth-child(2){width:52%;z-index:2}
+.mini{display:flex;gap:12px;align-items:center;background:var(--card);border-radius:18px;padding:10px 18px 10px 10px;margin-top:28px}.mini svg{width:52px;height:74px;background:var(--sand);border-radius:12px;padding:6px}
+.pic{border-radius:22px;position:relative}.card{position:relative}.card .heart{position:absolute;top:10px;right:10px;width:40px;height:40px;padding:0;margin:0;background:var(--card);z-index:1}
+.tile{background:var(--sand);border-radius:22px;padding:28px}.tile p{margin-top:8px}
+.form{display:grid;gap:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+</style></head><body>
+<div class="bar" id="bar"></div>
+<header><a class="logo" href="#home">Lumière</a><nav id="nav"></nav>
+<div class="tools"><input id="q" type="search" style="width:150px;padding:6px 14px"><select id="lang" aria-label="Language"><option value="0">EN</option><option value="1">FR</option><option value="2">RU</option></select><select id="cur" aria-label="Currency"><option>USD</option><option>RUB</option></select><button data-a="saved" aria-label="Saved">♡</button><button data-a="open" id="bagbtn"></button></div></header>
+<main id="main"></main><footer id="foot"></footer><aside id="bag" hidden></aside>
+<script>
+const RATE=80; // sample USD→RUB rate, edit before launch
+let q='',fav={},L=0,C='USD',cat='all',bag={},code=false,msg='',end=Date.now()+172800000;
+const t=s=>s.split('|')[L];
+const $=id=>document.getElementById(id);
+const money=u=>C==='USD'?'$'+u.toFixed(2):Math.round(u*RATE).toLocaleString('ru-RU')+' ₽';
+const CATS={serum:'Serums|Sérums|Сыворотки',cream:'Moisturisers|Hydratants|Кремы',clean:'Cleansers|Nettoyants|Очищение',spf:'Sunscreens|Solaires|Солнцезащита',mask:'Face masks|Masques|Маски',makeup:'Makeup and essentials|Maquillage et essentiels|Макияж и аксессуары'};
+// id, category, names, price, sale price, shape, colour, size, key ingredients, benefit, use
+const U={am:'Apply to clean skin morning and evening.|Appliquer matin et soir sur peau propre.|Наносите утром и вечером на чистую кожу.',
+cl:'Massage onto damp skin, then rinse.|Masser sur peau humide puis rincer.|Помассируйте влажную кожу и смойте.',
+sp:'Apply generously before sun; reapply every two hours.|Appliquer généreusement avant l’exposition ; renouveler toutes les deux heures.|Щедро нанесите перед выходом на солнце; обновляйте каждые два часа.',
+mk:'Apply a thin layer for 10 minutes, then rinse.|Poser 10 minutes en fine couche puis rincer.|Нанесите тонким слоем на 10 минут и смойте.',
+co:'Tap on and build to taste.|Tapoter et moduler selon l’envie.|Наносите похлопываниями, наслаивая по желанию.'};
+const P=[
+[1,'serum','Radiance C Serum|Sérum éclat C|Сыворотка сияния C',64,48,'b','#d79a55','30 ml','Vitamin C, ferulic acid|Vitamine C, acide férulique|Витамин C, феруловая кислота','Brighter, more even-looking tone|Teint plus lumineux et uniforme|Сияющий и ровный тон','am'],
+[2,'serum','Hydra Pearl Serum|Sérum perle hydratant|Увлажняющая сыворотка',58,0,'b','#c9d3d0','30 ml','Hyaluronic acid, panthenol|Acide hyaluronique, panthénol|Гиалуроновая кислота, пантенол','Plump, hydrated skin|Peau repulpée et hydratée|Увлажнённая, упругая кожа','am'],
+[3,'cream','Velvet Rose Cream|Crème velours rose|Бархатный крем с розой',72,54,'j','#c98f8b','50 ml','Ceramides, rose extract|Céramides, extrait de rose|Церамиды, экстракт розы','Comfort and a supported skin barrier|Confort et barrière cutanée soutenue|Комфорт и поддержка защитного барьера','am'],
+[4,'clean','Silk Cleansing Milk|Lait démaquillant soie|Шёлковое молочко',34,0,'t','#e6d8c1','150 ml','Oat, glycerin|Avoine, glycérine|Овёс, глицерин','Gentle cleansing without tightness|Nettoie en douceur sans tiraillement|Мягкое очищение без стянутости','cl'],
+[5,'spf','Veil SPF 50|Voile SPF 50|Флюид SPF 50',42,0,'t','#e3bc8c','50 ml','UV filters, niacinamide|Filtres UV, niacinamide|УФ-фильтры, ниацинамид','Daily UVA and UVB protection|Protection UVA et UVB au quotidien|Ежедневная защита от UVA и UVB','sp'],
+[6,'mask','Champagne Clay Mask|Masque argile champagne|Глиняная маска',46,35,'j','#cdb48b','75 ml','Kaolin, squalane|Kaolin, squalane|Каолин, сквалан','Smoother-looking pores|Pores visiblement lissés|Поры выглядят менее заметными','mk'],
+[7,'makeup','Satin Rouge Lipstick|Rouge à lèvres satin|Атласная помада',32,24,'l','#9d4a4c','3.5 g','Shea butter, vitamin E|Beurre de karité, vitamine E|Масло ши, витамин E','Soft colour and comfort|Couleur douce et confortable|Мягкий цвет и комфорт','co'],
+[8,'makeup','Skin Tint Glow|Teint éclat léger|Тинт-сияние',44,0,'t','#c6906f','30 ml','Squalane, mineral pigments|Squalane, pigments minéraux|Сквалан, минеральные пигменты','Sheer, luminous coverage|Couvrance légère et lumineuse|Лёгкое сияющее покрытие','co']];
+const D={serum:['b','30 ml','Niacinamide, peptides|Niacinamide, peptides|Ниацинамид, пептиды','Smoother, fresher-looking skin|Peau visiblement lisse et fraîche|Гладкая и свежая кожа','am'],cream:['j','50 ml','Ceramides, squalane|Céramides, squalane|Церамиды, сквалан','Lasting comfort and softness|Confort et douceur durables|Комфорт и мягкость','am'],clean:['t','150 ml','Glycerin, chamomile|Glycérine, camomille|Глицерин, ромашка','Fresh, gently cleansed skin|Peau fraîche et nettoyée en douceur|Свежая и чистая кожа','cl'],spf:['t','50 ml','UV filters, vitamin E|Filtres UV, vitamine E|УФ-фильтры, витамин E','Daily UV protection|Protection UV quotidienne|Ежедневная защита от УФ','sp'],mask:['j','75 ml','Kaolin, aloe|Kaolin, aloès|Каолин, алоэ','A refreshed look|Un teint reposé|Отдохнувший вид кожи','mk'],makeup:['l','4 g','Jojoba oil, vitamin E|Huile de jojoba, vitamine E|Масло жожоба, витамин E','Comfortable, buildable colour|Couleur modulable et confortable|Комфортный цвет','co']};
+`serum;Peptide Firm Serum|Sérum peptides fermeté|Пептидная сыворотка;68;0;#b9a58c
+serum;Rose Dew Essence|Essence rosée de rose|Эссенция с розой;39;29;#cf9a96
+serum;Niacinamide Clarity Drops|Gouttes clarté niacinamide|Капли с ниацинамидом;36;0;#a9b7a2
+serum;Night Renewal Oil|Huile de nuit|Ночное масло;62;0;#c48a3f
+cream;Cloud Gel Cream|Gel-crème nuage|Крем-гель «Облако»;48;0;#c5d5da
+cream;Midnight Repair Cream|Crème de nuit|Ночной крем;78;59;#5d5368
+cream;Eye Comfort Cream|Crème contour des yeux|Крем для глаз;44;0;#dfc3b4
+cream;Body Silk Butter|Beurre corps soie|Баттер для тела;38;0;#d8b98f
+clean;Amber Cleansing Balm|Baume démaquillant ambré|Бальзам для умывания;41;31;#c9974f;j
+clean;Foaming Rice Cleanser|Mousse au riz|Рисовая пенка;29;0;#e9e0cf
+clean;Petal Micellar Water|Eau micellaire aux pétales|Мицеллярная вода;24;0;#e3b9bb;b
+spf;Sheer Mineral SPF 30|Écran minéral SPF 30|Минеральный SPF 30;38;0;#d7b59a
+spf;Glow Sun Serum SPF 50|Sérum solaire SPF 50|Солнцезащитная сыворотка;47;37;#e0a85e;b
+mask;Overnight Pearl Mask|Masque de nuit perle|Ночная маска;52;0;#cfc8d6
+mask;Honey Comfort Mask|Masque confort au miel|Медовая маска;43;0;#d9a441
+makeup;Nude Muse Lipstick|Rouge nude|Нюдовая помада;32;0;#b8786a
+makeup;Soft Petal Blush|Blush pétale|Румяна;30;22;#d5858a;j
+makeup;Lash Definition Mascara|Mascara définition|Тушь для ресниц;28;0;#2d2622;t
+makeup;Champagne Highlighter|Enlumineur champagne|Хайлайтер;36;0;#dcc49a;j
+makeup;Rose Lip Oil|Huile à lèvres rose|Масло для губ;26;0;#c5706d;t`.split('\n').forEach(r=>{const [c,n,a,b,col,sh]=r.split(';'),d=D[c];P.push([P.length+1,c,n,+a,+b,sh||d[0],col,c==='makeup'?'1 pc':d[1],d[2],d[3],d[4]])});
+function art(s,c){const cap='#8b6f45';
+let g={b:`<path fill="${cap}" d="M40 30h20v30H40z"/><rect fill="#171311" x="42" y="12" width="16" height="20" rx="8"/><rect fill="${c}" x="22" y="58" width="56" height="100" rx="12"/>`,
+j:`<rect fill="${cap}" x="12" y="78" width="76" height="24" rx="4"/><rect fill="${c}" x="8" y="100" width="84" height="58" rx="14"/>`,
+t:`<path fill="${c}" d="M22 20h56l-6 120H28z"/><rect fill="${cap}" x="30" y="138" width="40" height="20"/>`,
+l:`<path fill="${c}" d="M39 70V40l22-18v48z"/><rect fill="${cap}" x="36" y="70" width="28" height="30"/><rect fill="#171311" x="31" y="98" width="38" height="60"/>`}[s];
+return `<svg viewBox="0 0 100 160" aria-hidden="true">${g}<rect x="30" y="112" width="40" height="22" fill="#fffaf2"/><text x="50" y="126" text-anchor="middle" font-size="7" fill="#171311" font-family="Georgia">LUMIÈRE</text></svg>`}
+const price=p=>p[4]?`<del>${money(p[3])}</del><span class="sale">${money(p[4])}</span>`:money(p[3]);
+const add=()=>t('Add to bag|Ajouter au panier|В корзину');
+const card=p=>`<article class="card"><button class="heart" data-a="fav" data-i="${p[0]}" aria-label="♡" aria-pressed="${!!fav[p[0]]}">${fav[p[0]]?'♥':'♡'}</button><a href="#p-${p[0]}"><div class="pic">${art(p[5],p[6])}</div><h3>${t(p[2])}</h3></a><div>${price(p)}</div><button data-a="add" data-i="${p[0]}">${add()}</button></article>`;
+const grid=(h,l)=>`<section><h2>${h}</h2><div class="grid">${l.map(card).join('')}</div></section>`;
+const note=()=>t('Sample reviews for this demo|Avis fictifs pour la démo|Примеры отзывов для демо');
+const reviews=()=>`<section><h2>${t('Customer reviews|Avis clients|Отзывы')}</h2><p>${note()}</p><div class="grid">${['“Feels light and leaves my skin soft.”|« Texture légère, peau toute douce. »|«Лёгкая текстура, кожа стала мягкой».','“The packaging looks lovely on my shelf.”|« Le flacon est superbe sur mon étagère. »|«Упаковка прекрасно смотрится на полке».','“A calm, easy evening routine.”|« Une routine du soir simple et apaisante. »|«Простой и приятный вечерний уход».'].map(q=>`<blockquote><h3>${t(q)}</h3><p>★★★★★</p></blockquote>`).join('')}</div></section>`;
+const timer=()=>`<div class="timer" id="timer">${clock()}</div><small>${t('Demo countdown, not a real deadline|Compte à rebours de démonstration, sans échéance réelle|Демо-таймер, это не настоящий срок акции')}</small>`;
+function clock(){let s=Math.max(0,(end-Date.now())/1000|0);if(!s)end=Date.now()+172800000;return [s/3600,s%3600/60,s%60].map(n=>String(n|0).padStart(2,'0')).join(' : ')}
+const claim=()=>`<button data-a="claim">${code?t('GLOW20 applied|GLOW20 appliqué|GLOW20 применён'):t('Claim code GLOW20|Activer le code GLOW20|Получить код GLOW20')}</button><p><small>${t('20% off full-price items|20 % sur les articles à plein tarif|Скидка 20% на товары без уценки')}</small></p>`;
+const best=()=>[P[0],P[2],P[4],P[6]];
+const story=()=>t('Lumière began with a simple idea: a beautiful routine should feel easy. We choose textures you look forward to and explain what each formula is for.|Lumière est née d’une idée simple : une belle routine doit rester facile. Nous choisissons des textures agréables et expliquons le rôle de chaque formule.|Lumière началась с простой идеи: красивый уход должен быть лёгким. Мы выбираем приятные текстуры и объясняем, для чего нужно каждое средство.');
+const stage=l=>`<div class="stage">${l.map(i=>art(P[i-1][5],P[i-1][6])).join('')}</div>`;
+const tiles=l=>l.map(x=>`<div class="tile"><h3>${t(x[0])}</h3><p>${t(x[1])}</p></div>`).join('');
+function render(){
+const h=location.hash.slice(1)||'home';
+document.documentElement.lang=['en','fr','ru'][L];
+$('bar').textContent=t('Free shipping on orders over |Livraison offerte dès |Бесплатная доставка от ')+money(75);
+$('nav').innerHTML=[['home','Home|Accueil|Главная'],['skincare','Skincare|Soins|Уход'],['makeup','Makeup|Maquillage|Макияж'],['bestsellers','Bestsellers|Meilleures ventes|Хиты'],['offers','Offers|Offres|Акции'],['about','About us|À propos|О нас'],['contact','Contact|Contact|Контакты']].map(n=>`<a href="#${n[0]}" class="${h===n[0]?'on':''}">${t(n[1])}</a>`).join('');
+const bs=t('Bestsellers|Meilleures ventes|Хиты продаж');let v='';
+const p=h.startsWith('p-')&&P.find(x=>x[0]==h.slice(2));
+if(p){v=`<section class="two"><div><div class="pic">${art(p[5],p[6])}</div><div class="row">${[p[5],'j'].map(s=>`<div class="pic" style="width:90px;padding:8px">${art(s,p[6])}</div>`).slice(0,1).join('')}</div></div><div><h2>${t(p[2])}</h2><h3>${price(p)}</h3><dl>${[['Size|Contenance|Объём',p[7]],['Key ingredients|Ingrédients clés|Ключевые ингредиенты',t(p[8])],['Skin benefits|Bienfaits|Польза для кожи',t(p[9])],['How to use|Mode d’emploi|Применение',t(U[p[10]])]].map(r=>`<dt>${t(r[0])}</dt><dd>${r[1]}</dd>`).join('')}</dl><p style="margin-top:24px"><button class="solid" data-a="add" data-i="${p[0]}">${add()}</button></p></div></section>`+reviews()}
+else if(h==='skincare'){const l=P.filter(x=>x[1]!=='makeup'&&(cat==='all'||x[1]===cat));v=`<section><h2>${t('Skincare|Soins|Уход за кожей')}</h2><div class="chips">${['all','serum','cream','clean','spf','mask'].map(c=>`<button data-a="cat" data-i="${c}" class="${cat===c?'solid':''}">${c==='all'?t('All|Tout|Все'):t(CATS[c])}</button>`).join('')}</div><div class="grid">${l.map(card).join('')}</div></section>`}
+else if(h==='makeup')v=grid(t(CATS.makeup),P.filter(x=>x[1]==='makeup'));
+else if(h==='bestsellers')v=grid(bs,best());
+else if(h==='offers')v=`<section class="rose"><h1>Beauty Week</h1><p>${t('Selected favourites at a softer price|Vos essentiels à prix doux|Любимые средства по приятной цене')}</p>${timer()}<p style="margin-top:20px"></p>${claim()}</section>`+grid(t('Discounted collection|La sélection en promotion|Товары со скидкой'),P.filter(x=>x[4]));
+else if(h==='search')v=grid(t('Search results|Résultats|Результаты'),P.filter(x=>x[2].toLowerCase().includes(q)))+(P.some(x=>x[2].toLowerCase().includes(q))?'':`<section>${t('No matches. Try “serum” or “rose”.|Aucun résultat. Essayez « sérum » ou « rose ».|Ничего не найдено. Попробуйте «крем».')}</section>`);
+else if(h==='saved')v=grid(t('Saved products|Mes favoris|Избранное'),P.filter(x=>fav[x[0]]))+`<section>${t('Tap ♡ on any product to save it.|Touchez ♡ pour enregistrer un produit.|Нажмите ♡, чтобы сохранить товар.')}</section>`;
+else if(h==='about')v=`<section class="hero"><div><h1>${t('Beauty, made unhurried.|La beauté, sans hâte.|Красота без спешки.')}</h1><p>${story()}</p></div>${stage([2,3,9])}</section><section><h2>${t('What we care about|Nos engagements|Что для нас важно')}</h2><div class="grid">${tiles([['Clear ingredients|Ingrédients clairs|Понятный состав','Every product page lists its key ingredients.|Chaque fiche indique les ingrédients clés.|На странице товара указаны ключевые ингредиенты.'],['Simple routines|Routines simples|Простой уход','Four steps are enough to start.|Quatre étapes suffisent.|Для начала хватит четырёх шагов.'],['Honest offers|Offres honnêtes|Честные акции','Old and new prices appear side by side.|Ancien et nouveau prix côte à côte.|Старая и новая цена всегда рядом.']])}</div></section>`+reviews();
+else if(h==='contact')v=`<section class="two"><div><h1>${t('Contact us|Contactez-nous|Свяжитесь с нами')}</h1><p>${t('Ask about a product or your routine.|Une question sur un produit ou votre routine ?|Спросите о товаре или уходе.')}</p><br><div class="form"><input id="nm" placeholder="${t('Your name|Votre nom|Ваше имя')}"><input id="em" type="email" placeholder="Email"><textarea id="ms" rows="5" placeholder="${t('Message|Message|Сообщение')}"></textarea><button class="solid" data-a="send">${t('Send message|Envoyer|Отправить')}</button><p id="sent" role="status"></p></div></div><div class="form">${tiles([['Delivery|Livraison|Доставка','Free on orders over $75.|Offerte dès 75 $.|Бесплатно от 75 $.'],['Which product first?|Par quoi commencer ?|С чего начать?','Start with a cleanser, a moisturiser and SPF.|Un nettoyant, un hydratant et un SPF.|Очищение, крем и SPF.'],['Can I order now?|Puis-je commander ?|Можно заказать?','Not yet. This is a demo store.|Pas encore : c’est une démo.|Пока нет: это демо-магазин.']])}</div></section>`;
+else v=`<section class="hero"><div><h1>${t('Discover Your Natural Radiance.|Révélez votre éclat naturel.|Откройте своё естественное сияние.')}</h1><p>${t('Skincare and makeup made for quiet daily rituals.|Soins et maquillage pour vos rituels du quotidien.|Уход и макияж для ежедневных ритуалов.')}</p><div class="row"><a href="#skincare"><button class="solid">${t('Shop Skincare|Acheter les soins|Купить уход')}</button></a><a href="#bestsellers"><button>${t('Explore Bestsellers|Voir les meilleures ventes|Смотреть хиты')}</button></a></div><div class="row">${[P[2],P[0]].map(p=>`<a class="mini" href="#p-${p[0]}">${art(p[5],p[6])}<span><b>${t(p[2])}</b><br>${price(p)}</span></a>`).join('')}</div></div>${stage([1,3,5])}</section>
+<section><h2>${t('Featured collections|Nos collections|Коллекции')}</h2><div class="grid">${Object.keys(CATS).map(c=>`<a class="col" href="#${c==='makeup'?'makeup':'skincare'}" data-a="col" data-i="${c}"><h3>${t(CATS[c])}</h3></a>`).join('')}</div></section>`+grid(bs,best())+`<section><h2>${t('Your four-step ritual|Votre rituel en quatre étapes|Ритуал из четырёх шагов')}</h2><div class="grid">${tiles([['1. Cleanse|1. Nettoyer|1. Очищение','Start fresh.|Repartez à neuf.|Начните с чистой кожи.'],['2. Treat|2. Traiter|2. Сыворотка','Add your serum.|Appliquez votre sérum.|Нанесите сыворотку.'],['3. Moisturise|3. Hydrater|3. Увлажнение','Seal in comfort.|Scellez le confort.|Закрепите комфорт кремом.'],['4. Protect|4. Protéger|4. Защита','Finish mornings with SPF.|Le matin, finissez par un SPF.|Утром завершите SPF.']])}</div></section><section class="band"><h2>${t('The limited Rose Ritual|Le Rituel Rose en édition limitée|Лимитированный ритуал «Роза»')}</h2>${timer()}<br><a href="#offers"><button>${t('See the offers|Voir les offres|Смотреть акции')}</button></a></section><section><h2>${t('Shop all products|Tous les produits|Все товары')} (${P.length})</h2><div class="chips">${['all',...Object.keys(CATS)].map(c=>`<button data-a="cat" data-i="${c}" class="${cat===c?'solid':''}">${c==='all'?t('All|Tout|Все'):t(CATS[c])}</button>`).join('')}</div><div class="grid">${P.filter(x=>cat==='all'||x[1]===cat).map(card).join('')}</div></section>`+reviews()+`<section class="two" style="background:var(--sand)"><div><h2>${t('Our story|Notre histoire|Наша история')}</h2><p>${story()}</p><br><a href="#about"><button>${t('About us|À propos|О нас')}</button></a></div><div><h2>${t('Newsletter|La lettre Lumière|Рассылка')}</h2><div class="row"><input id="mail" type="email" placeholder="email@example.com" aria-label="Email"><button class="solid" data-a="sub">${t('Subscribe|S’abonner|Подписаться')}</button></div><p id="subm" role="status"></p></div></section>`;
+$('q').placeholder=t('Search|Rechercher|Поиск');
+$('main').innerHTML=v;
+$('foot').textContent=t('Demo store: no payments or orders. Ruble prices use a sample rate of |Boutique de démonstration : aucun paiement ni commande. Taux rouble indicatif : |Демо-магазин: оплата и заказы не принимаются. Примерный курс: ')+'$1 = '+RATE+' ₽';
+cart()}
+function cart(){
+let n=0,sum=0,off=0,rows='';
+for(const i in bag){const p=P[i-1],q=bag[i],u=p[4]||p[3];n+=q;sum+=u*q;if(code&&!p[4])off+=u*q*.2;
+rows+=`<div class="line"><span>${t(p[2])} × ${q}<br>${money(u*q)}</span><span><button data-a="less" data-i="${i}" aria-label="−">−</button> <button data-a="add" data-i="${i}" aria-label="+">+</button></span></div>`}
+$('bagbtn').textContent=t('Bag|Panier|Корзина')+' ('+n+')';
+const total=sum-off;
+$('bag').innerHTML=`<button data-a="close">${t('Close|Fermer|Закрыть')}</button><h2>${t('Your bag|Votre panier|Ваша корзина')}</h2>${rows||t('Your bag is empty. Add a product to begin.|Votre panier est vide. Ajoutez un produit.|Корзина пуста. Добавьте товар.')}${n?`<p>${off?'GLOW20: −'+money(off)+'<br>':''}${t('Shipping|Livraison|Доставка')}: ${total>75?money(0):money(8)}</p><h3>${t('Total|Total|Итого')}: ${money(total+(total>75?0:8))}</h3><p><button class="solid" data-a="pay">${t('Checkout|Commander|Оформить')}</button></p><p role="status">${msg}</p>`:''}<p>${claim()}</p>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const a=b.dataset.a,i=b.dataset.i;msg='';
+if(a==='add'){bag[i]=(bag[i]||0)+1;$('bag').hidden=false}
+if(a==='less'&&!--bag[i])delete bag[i];
+if(a==='fav')fav[i]=!fav[i];
+if(a==='saved'){location.hash='saved';return}
+if(a==='send'){$('sent').textContent=$('nm').value&&$('ms').value&&$('em').value&&$('em').checkValidity()?t('Demo only: your message was not sent.|Démo : message non envoyé.|Демо: сообщение не отправлено.'):t('Fill in your name, a valid email and a message.|Indiquez nom, e-mail valide et message.|Укажите имя, email и сообщение.');return}
+if(a==='open')$('bag').hidden=false;
+if(a==='close')$('bag').hidden=true;
+if(a==='claim')code=true;
+if(a==='cat')cat=i;
+if(a==='col'){cat=i;return}
+if(a==='pay')msg=t('This is a demo, so no order was placed.|Ceci est une démo : aucune commande passée.|Это демо: заказ не оформлен.');
+if(a==='sub'){$('subm').textContent=$('mail').value&&$('mail').checkValidity()?t('Demo only: your email was not saved.|Démo : votre e-mail n’est pas enregistré.|Демо: ваш адрес не сохранён.'):t('Enter a valid email address.|Saisissez une adresse e-mail valide.|Введите корректный email.');return}
+if(a==='cat'||a==='claim'||a==='fav')render();else cart()});
+$('q').oninput=e=>{q=e.target.value.toLowerCase();if(location.hash==='#search')render();else location.hash='search'};
+$('lang').onchange=e=>{L=+e.target.value;render()};
+$('cur').onchange=e=>{C=e.target.value;render()};
+addEventListener('hashchange',()=>{$('bag').hidden=true;render();scrollTo(0,0)});
+setInterval(()=>{const e=$('timer');if(e)e.textContent=clock()},1000);
+render();
+</script></body></html>

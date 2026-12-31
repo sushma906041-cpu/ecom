@@ -1,0 +1,2 @@
+import {Page} from '../../components/Page';import {config} from '../../data/site';
+export const Social=()=><Page title="Follow EcomDive" intro="Updates and new store designs."><div className="grid3 mt-6">{[['Instagram',config.instagram],['Facebook',config.facebook],['LinkedIn',config.linkedin]].map(([n,u])=>u?<a key={n} className="box" href={u} target="_blank" rel="noreferrer"><b>{n}</b><p>Visit our page →</p></a>:<div key={n} className="box border-dashed"><b>{n}</b><p>Coming soon</p></div>)}</div></Page>;
